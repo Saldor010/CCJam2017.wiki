@@ -12,8 +12,8 @@ After the first three lines, the program shifts through the file line by line to
 
 `07A1011050`
 
-The first two hexadecimal digits (07) are the X position of the entry,
-The next two digits (A1) are the Y position of the entry,
-The next three digits (011) are the type of the entry,
-The next two digits (05) are the metadata of the entry,
-and the last digit (0) determines whether the entry is a tile or an entity (0 for tile, 1 for entity).
+* The first two hexadecimal digits (07) are the X position of the entry,
+* The next two digits (A1) are the Y position of the entry,
+* The next three digits (011) are the type of the entry,
+* The next two digits (05) are the metadata of the entry,
+* and the last digit (0) determines whether the entry is a tile or an entity (0 for tile, 1 for entity).
